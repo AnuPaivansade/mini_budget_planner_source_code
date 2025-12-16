@@ -92,7 +92,6 @@ const ExpenseListScreen: React.FC<Props> = ({ db, setScreen }) => {
                   </Button>
                 </View>
 
-                {/* Expense Detail Dialog */}
                 {selectedExpense && (
                   <Portal>
                     <Dialog visible={dialogVisible} onDismiss={() => {setDialogVisible(false); setSelectedExpense(null)}} style={styles.dialog}>
