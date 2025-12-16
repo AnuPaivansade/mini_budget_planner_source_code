@@ -13,9 +13,3 @@ interface Budget {
     category: string;
     amount: number;
 }
-
-interface BudgetInput {
-    month: string;
-    category: string;
-    amoung: string;
-}
