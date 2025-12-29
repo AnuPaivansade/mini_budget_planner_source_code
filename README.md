@@ -9,6 +9,8 @@ During the course, the focus was on React Native application development rather 
 
 This project was implemented using React Native, React Native Paper, Expo’s Camera component, and a local SQLite database for data persistence. Due to the limited scope of the assignment, server-side rendering and React Context API were not utilized in the final implementation. The application UI is currently available in Finnish.
 
+Watch demo video: https://youtu.be/U7R_h6_xuss
+
 ## Features
 - Users can create a personal monthly budget to track their expenses:
   - Define a budget for the current month.
